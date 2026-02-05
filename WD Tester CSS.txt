@@ -1,6 +1,4 @@
-//WD Tester CSS - 148046//
-
-body {
+ {
    background-image: url('https://wallpaperaccess.com/full/1523923.png');
    color: #000000 !important;
    font-family: "Geo", serif;
