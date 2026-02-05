@@ -1,0 +1,22 @@
+//WD Tester CSS - 148046//
+
+body {
+   background-image: url('https://wallpaperaccess.com/full/1523923.png');
+   color: #000000 !important;
+   font-family: "Geo", serif;
+   cursor: url('https://cur.cursors-4u.net/symbols/sym-6/sym579.cur'), auto !important;
+}
+#header .navbar-main {
+   background-color: #FFC260;
+   border-radius: 10px 10px 0 0;
+}
+#sidebar .card {
+   background-color: #FFAE2D;
+   border-bottom: 6px solid #FFDDBB;
+   border-radius: 5px;
+}
+table th {
+   background-color: #3A1F04;
+   border-bottom: 3px dashed #362312;
+   color: #F2E9E4 !important;
+}
